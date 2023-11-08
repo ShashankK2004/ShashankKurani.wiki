@@ -20,7 +20,8 @@
 # WHEEL FLOW CHART
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/53991b27-f377-465d-a769-2229e9f0b428)
 # WHEEL CIRCUIT DIAGRAM
-![circuit daigram cargo robot](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/b98b5823-2890-445e-9b87-234772392008)
+![image](https://github.com/ShashankK2004/ShashankKurani/assets/145882991/0457c072-9051-433d-afae-48734421a21d)
+
 # BILL OF THE MATERIAL OF WHEEL
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-12/assets/145882991/63427071-6f48-4acc-abef-c6893e7d7977)
 # BATTERY SIZEING OF WHEEL
